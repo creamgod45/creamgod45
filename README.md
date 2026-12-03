@@ -6,5 +6,9 @@
 ---
 Tool Plugin for IDE
 
-[![Download Jetbrain plugin | LanguageManager](https://github.com/user-attachments/assets/46b1058e-e501-410e-a534-19f45c2aef7f)](https://plugins.jetbrains.com/plugin/32901-languagemanager)
-[![Download Jetbrain plugin | tera](https://github.com/user-attachments/assets/13d54cce-0a3d-4c07-a2fa-832036b8c226)](https://plugins.jetbrains.com/plugin/35612-tera--minijinja-studio?noRedirect=true)
+<a href="https://plugins.jetbrains.com/plugin/32901-languagemanager">
+  <img src="https://github.com/user-attachments/assets/46b1058e-e501-410e-a534-19f45c2aef7f" alt="Download Jetbrain plugin | LanguageManager" width="300">
+</a>
+<a href="https://plugins.jetbrains.com/plugin/35612-tera--minijinja-studio?noRedirect=true">
+  <img src="https://github.com/user-attachments/assets/13d54cce-0a3d-4c07-a2fa-832036b8c226" alt="Download Jetbrain plugin | tera" width="300">
+</a>
